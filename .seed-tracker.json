@@ -79,9 +79,9 @@
       "folderPath": "Problems/Level-1/General/Q0.12-product-of-two-integers",
       "lastSolvedAt": "2026-12-17T12:02:05.053Z"
     },
-    "Q0.9": {
-      "questionId": "Q0.9",
-      "title": "Print Integer with Explicit Sign",
+    "Q0.14": {
+      "questionId": "Q0.14",
+      "title": "ASCII Code to Character",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -89,10 +89,10 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
-      "lastSolvedAt": "2026-12-17T16:25:43.615Z"
+      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
+      "lastSolvedAt": "2026-12-17T16:25:45.234Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:25:43.615Z"
+  "lastSynced": "2026-12-17T16:25:45.234Z"
 }
