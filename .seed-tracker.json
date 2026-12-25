@@ -364,8 +364,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.152-average-of-array-elements",
       "lastSolvedAt": "2026-12-23T13:37:38.344Z"
+    },
+    "Q0.268": {
+      "questionId": "Q0.268",
+      "title": "Swap First and Last Words in Sentence",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
+      "lastSolvedAt": "2026-12-25T14:33:48.073Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-23T13:37:38.344Z"
+  "lastSynced": "2026-12-25T14:33:48.073Z"
 }
